@@ -1,6 +1,5 @@
 # Camryn Graham 
 # 12/5/25
-# I did not help anyone with this project, I did not receive help from anyone for this project and I did not use the internet in ANY way for this project
 import os
 
 SUNDAE = 5.00
