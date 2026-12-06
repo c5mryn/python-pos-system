@@ -53,6 +53,25 @@ This project was independently developed as a final programming project in Decem
 5. Generate an itemized receipt.
 6. Save the receipt as a text file using the customer's last name.
 
+## Program Workflow
+
+```mermaid
+flowchart TD
+    A([Start Program]) --> B[Enter Cashier and Customer Information]
+    B --> C[Collect Food Orders]
+    C --> D[Collect Beverage Orders]
+    D --> E{Customer Has Coupon?}
+    E -->|Yes| F[Apply $5 Discount]
+    E -->|No| G[Calculate Without Discount]
+    F --> H[Calculate 6% Sales Tax]
+    G --> H
+    H --> I[Calculate Final Cost]
+    I --> J[Generate Itemized Receipt]
+    J --> K[Save Receipt as TXT File]
+    K --> L([End Program])
+```
+
+
 ## How to Run
 
 1. Download or clone this repository.
