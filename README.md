@@ -70,6 +70,11 @@ flowchart TD
     J --> K[Save Receipt as TXT File]
     K --> L([End Program])
 ```
+## Sample Receipt
+
+The following receipt demonstrates the program's ability to process customer orders, calculate discounts and sales tax, and generate itemized transaction records.
+
+[View Sample Receipt](sample_receipt.txt)
 
 
 ## How to Run
